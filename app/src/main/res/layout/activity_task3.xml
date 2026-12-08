@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivPreview"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:scaleType="fitCenter"
+        android:background="#DDDDDD" />
+
+    <Button
+        android:id="@+id/btnPick"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pick Image" />
+
+    <Button
+        android:id="@+id/btnSaveDoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Document" />
+
+    <Button
+        android:id="@+id/btnOpenDoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Open Document" />
+
+    <Button
+        android:id="@+id/btnSaveMedia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save to Gallery" />
+
+    <Button
+        android:id="@+id/btnQueryMedia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="List Images" />
+
+    <Button
+        android:id="@+id/btnPermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Request Permission" />
+
+    <EditText
+        android:id="@+id/etFileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter image file name" />
+
+    <Button
+        android:id="@+id/btnCopy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Copy to Gallery" />
+
+    <Button
+        android:id="@+id/btnExport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Export Summary" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textIsSelectable="true" />
+
+    </ScrollView>
+
+</LinearLayout>
